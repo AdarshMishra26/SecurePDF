@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request, send_file
-from PyPDF2 import PdfReader, PdfWriter
+from pypdf import PdfReader, PdfWriter
 from io import BytesIO
 
 app = Flask(__name__)
